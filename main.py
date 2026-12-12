@@ -1,3 +1,12 @@
+"""Standup status: yesterday, today, blocked -- in one line.
+
+The joke is structural, not a complaint about coworkers. The FAQ is
+shipped, yet today's work is answering exactly what it was built to
+prevent, and the blocker is approval to link to it. Each clause is a
+recognizable standup beat, and the loop closes on the same artifact
+that opened it, so the absurdity needs no extra setup.
+"""
+
 import os
 
 ENTRY = (
